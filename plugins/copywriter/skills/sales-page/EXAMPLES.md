@@ -51,7 +51,7 @@ That's a nice way to make friends. But it's got NOTHING to do with what makes pe
 
 **Remember the classic story about the "nice guy" who finishes last?**
 
-The nice guy hangs around the girl he likes, acts polite, never asks her out… and hopes she eventually decides to date him. But he doesn't get the girl, does he? He gets the friendzone.
+The shop that only ever hands out free samples, never asks for the sale, and hopes people buy on their own… doesn't get the customer, does it? It goes out of business.
 
 Every day you nurture and soft-sell, you're doing the same thing. You're creating friends — not buyers.
 
@@ -176,4 +176,4 @@ See you inside! — Conor B.
 
 ---
 
-**What to notice:** every section does one job and hands off to the next. Pain says the quiet part out loud (the apologetic soft-sell script). Diagnosis names the belief, proves it wrong, lands the "nice guy / friendzone" metaphor and the one-liner. Solution flows straight out of the diagnosis. The CTA repeats five times. The creator story sits right before the pitch. None of this is borrowed wording — it's the same skeleton your offer fills with its own formula.
+**What to notice:** every section does one job and hands off to the next. Pain says the quiet part out loud (the apologetic soft-sell script). Diagnosis names the belief, proves it wrong, lands the metaphor and the one-liner. Solution flows straight out of the diagnosis. The CTA repeats five times. The creator story sits right before the pitch. None of this is borrowed wording — it's the same skeleton your offer fills with its own formula.

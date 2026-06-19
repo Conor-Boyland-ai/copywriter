@@ -16,7 +16,7 @@ Real emails from three sequences. Each mode shows representative full emails plu
 >
 > I know a lot of marketers opt you in with a vague freebie then pester you with clickbait. **This is NOT one of those lists, and I'll prove it in the coming days.** Over the next few days I'll send my best material on turning ideas into digital products — [lists 4–5 specific topics].
 >
-> [Why listen to me — one tight credibility paragraph: built first 7-figure business selling dating advice on cold YouTube traffic, helped 2,500+ students launch.]
+> [Why listen to me — one tight credibility paragraph: built a 7-figure digital product business, helped 2,500+ students launch.]
 >
 > One favor before I let you go: **reply and tell me your #1 challenge with launching your digital product.** My assistant reads every response — it helps me make better content (and helps my emails land in your primary inbox). Excited to have you here. — Conor
 

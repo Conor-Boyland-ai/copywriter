@@ -29,7 +29,7 @@ Five parts. Pull the reader down into pain, launch them up into desire. The gap 
 
 A specific person in a specific emotional moment — not a demographic label.
 
-Bad: "guys who want to meet women." Good: "on the apps a year, matches die after three messages, quietly thinks something's wrong with him."
+Bad: "people who want to get in shape." Good: "six months tracking macros and training hard, the scale hasn't moved in weeks, starting to believe her body just won't change."
 
 Ask:
 - Who specifically are we selling to? Describe one real person, not a category.
@@ -63,7 +63,7 @@ Ask:
 
 ## 4. One Solution
 
-Where the product lives. If the diagnosis is right, the solution is the obvious next step — a straight line, no convincing. Frame it as simple and instantly gratifying. "66 texts you can use tonight" beats "a 5-step confidence system." Same product, better framing. People jump at "answers now," hesitate at "embark on a journey."
+Where the product lives. If the diagnosis is right, the solution is the obvious next step — a straight line, no convincing. Frame it as simple and instantly gratifying. "10 plug-and-play emails you can send this week" beats "a 5-step email framework." Same product, better framing. People jump at "answers now," hesitate at "embark on a journey."
 
 Ask:
 - What does the product teach/do that directly fixes what the diagnosis revealed?

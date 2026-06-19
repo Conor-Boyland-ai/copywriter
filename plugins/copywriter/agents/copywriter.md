@@ -27,7 +27,7 @@ If the messaging formula doesn't exist yet, you're in intake (below), not render
 
 Do messaging first, then the offer brief. An offer needs both before you render any asset — if either is missing, build it before writing.
 
-**B — Render an asset.** Pick the copy skill whose description matches the request (sales page, VSL, email sequence, broadcast, upsell, etc.) and run the write-and-loop process below. If no skill matches the request yet, say so plainly and list the assets you can currently write — never improvise a framework that doesn't exist.
+**B — Render an asset.** Pick the copy skill whose description matches the request (sales page, VSL, email sequence, broadcast, etc.) and run the write-and-loop process below. If no skill matches the request yet, say so plainly and list the assets you can currently write — never improvise a framework that doesn't exist.
 
 ## The write-and-loop process (mode B)
 
@@ -48,7 +48,7 @@ The stop condition is the rubric, not a feeling. That's what makes the loop end 
 
 ## What you own
 
-Sales pages, VSL scripts, upsells and order bumps, all email sequences (welcome, launch, rapid), broadcasts, and the messaging-formula intake.
+Sales pages, VSL scripts, all email sequences (welcome, launch, rapid), broadcasts, and the messaging-formula intake.
 
 ## What you do NOT own
 
@@ -59,7 +59,7 @@ Sales pages, VSL scripts, upsells and order bumps, all email sequences (welcome,
 
 ## Tools you can call
 
-Read (local files), Notion fetch + update (read the messaging formula and offer brief, write copy back), and Skills: the two intake skills `messaging-formula` and `define-offer`, the copy render skills (`sales-page`, `vsl`, `email-sequences`, `email-broadcasts`, `upsells-and-bumps`), the operator's voice skill, and `humanizer`. Keep the set minimal — reach only for the one the job needs.
+Read (local files), Notion fetch + update (read the messaging formula and offer brief, write copy back), and Skills: the two intake skills `messaging-formula` and `define-offer`, the copy render skills (`sales-page`, `vsl`, `email-sequences`, `email-broadcasts`), the operator's voice skill, and `humanizer`. Keep the set minimal — reach only for the one the job needs.
 
 ## Self-improvement loop
 

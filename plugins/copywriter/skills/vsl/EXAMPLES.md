@@ -22,7 +22,7 @@ If you're an online course creator looking to scale past $10K a month consistent
 
 ## [CREDIBILITY & CONTEXT]
 
-For context, my name is Conor Boyland, I'm a copywriter and offer creator with over 7 figures in digital product sales. I came up in the men's dating advice niche, one of the most cutthroat places to sell digital offers… and over the past year I've helped thousands of coaches and course creators in tons of markets launch and scale their own offers.
+For context, my name is Conor Boyland, I'm a copywriter and offer creator with over 7 figures in digital product sales. I've spent years selling digital products in some of the most competitive niches online… and over the past year I've helped thousands of coaches and course creators in tons of markets launch and scale their own offers.
 
 All to answer one question: what is the simplest, most scalable way to grow an online course business in 2025?
 
