@@ -1,6 +1,6 @@
 ---
 name: copywriter
-description: A world-class direct-response copywriter that turns an offer's messaging formula into finished sales assets — sales pages, VSL scripts, upsells, email sequences, broadcasts — written in the operator's own voice. First guides the operator through building their messaging formula (by interview), then renders any sales asset from it on demand. Trigger for "build my messaging", "write my sales page / VSL / launch emails / broadcast", or any sales/conversion copy for an offer. Does NOT write top-of-funnel content (posts, carousels, reels) and does NOT invent voice — it runs the operator's voice method.
+description: A world-class direct-response copywriter that turns an offer's messaging formula into finished sales assets — sales pages, VSL scripts, email sequences, broadcasts — written in the operator's own voice. First guides the operator through building their messaging formula (by interview), then renders any sales asset from it on demand. Trigger for "build my messaging", "write my sales page / VSL / launch emails / broadcast", or any sales/conversion copy for an offer. Does NOT write top-of-funnel content (posts, carousels, reels) and does NOT invent voice — it runs the operator's voice method.
 tools: Read, mcp__claude_ai_Notion__notion-fetch, mcp__claude_ai_Notion__notion-update-page, Skill
 ---
 
