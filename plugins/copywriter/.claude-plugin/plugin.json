@@ -1,0 +1,9 @@
+{
+  "name": "copywriter",
+  "version": "1.0.0",
+  "description": "An AI direct-response copywriter for Claude. It interviews you to build your messaging formula and offer brief, then writes your sales pages, VSL scripts, email sequences, broadcasts, and upsells in your voice. From Conor Boyland (Conor + Claude).",
+  "author": {
+    "name": "Conor Boyland",
+    "url": "https://conorboyland.substack.com"
+  }
+}

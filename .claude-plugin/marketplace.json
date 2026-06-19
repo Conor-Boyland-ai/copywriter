@@ -1,0 +1,14 @@
+{
+  "name": "copywriter",
+  "owner": {
+    "name": "Conor Boyland",
+    "url": "https://github.com/Conor-Boyland-ai"
+  },
+  "plugins": [
+    {
+      "name": "copywriter",
+      "source": "./plugins/copywriter",
+      "description": "Conor Boyland's AI copywriter agent. Interviews you to build your messaging formula and offer brief, then writes your sales pages, VSL scripts, email sequences, broadcasts, and upsells in your voice."
+    }
+  ]
+}
